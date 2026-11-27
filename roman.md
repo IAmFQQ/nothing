@@ -1,10 +1,5 @@
 # 12. Integer to Roman
 
-**Status:** Solved  
-**Difficulty:** Medium
-
----
-
 Seven symbols represent Roman numerals with the following values:
 
 | Symbol | Value |
@@ -75,3 +70,6 @@ Given an integer, convert it to a Roman numeral.
 ## Constraints
 
 - `1 <= num <= 3999`
+
+### Optional
+- The solution must have O(1) time complexity (with respect to num; the input size is bounded by the constraint above).
